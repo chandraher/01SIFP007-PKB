@@ -54,10 +54,4 @@ for epoch in range(3001):
     W1 -= lr * X.T @ d1 / len(X)
     b1 -= lr * d1.mean(axis=0, keepdims=True)
 
-# 4. Uji pada mahasiswa baru
-print("\nPrediksi mahasiswa baru:")
-baru = np.array([[6, 70], [2, 90], [4.5, 80], [1, 40]])
-_, p = maju(skala(baru))
-for (belajar, hadir), peluang in zip(baru, p[:, 0]):
-    hasil = "LULUS" if peluang > 0.5 else "TIDAK LULUS"
-    print(f"Belajar {belajar:>3} jam, hadir {hadir:.0f}% -> peluang lulus {peluang:.2f} -> {hasil}")
+#contoh perubahan
